@@ -1,0 +1,22 @@
+/* Botões: metade no fio, metade solta. */
+.botao {
+  background: var(--cor-linha);
+  color: var(--cor-papel);
+  padding: var(--espaco);
+  border-radius: var(--raio);
+}
+.botao:hover {
+  background: #93331f;
+}
+.botao-primario {
+  background: #b3402a;
+  color: #f6efe3;
+  padding: 16px;
+  border-radius: 10px;
+}
+#topo .nav .item a {
+  color: var(--cor-tinta) !important;
+}
+.botao {
+  letter-spacing: 0.02em;
+}

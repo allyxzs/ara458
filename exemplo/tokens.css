@@ -1,0 +1,13 @@
+/* Paleta e medidas da casa: a urdidura do tear. */
+:root {
+  --cor-tinta: #243447;
+  --cor-papel: #f6efe3;
+  --cor-linha: #b3402a;
+  --cor-erva: #4d7c5f;
+  --cor-ceu: #3e6d9c;
+  --cor-sol: #d9a441;
+  --cor-roxo-esquecido: #7a4d8f;
+  --espaco: 16px;
+  --raio: 10px;
+  --fonte: Georgia, "Times New Roman", serif;
+}

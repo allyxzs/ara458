@@ -1,0 +1,33 @@
+/* Cartões e avisos do tecido. */
+.cartao {
+  background: var(--cor-papel);
+  border: 1px solid var(--cor-erva);
+  padding: 16px;
+  border-radius: 10px;
+  color: var(--cor-tinta);
+  font-family: var(--fonte);
+}
+.cartao-titulo {
+  color: var(--cor-ceu);
+  margin: 0 0 16px;
+}
+.aviso {
+  background: #ffe9a8;
+  color: rgb(36, 52, 71);
+  border-color: var(--cor-alerta);
+}
+.painel {
+  background: var(--cor-papel);
+  border: 1px solid var(--cor-erva);
+  padding: 16px;
+  border-radius: 10px;
+  color: var(--cor-tinta);
+  font-family: var(--fonte);
+}
+.etiqueta {
+  color: var(--cor-sol);
+  color: var(--cor-linha);
+}
+body main .lista .item .link span {
+  text-decoration: none;
+}
